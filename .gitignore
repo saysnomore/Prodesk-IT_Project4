@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+
+# Environment / secrets — CRITICAL: never commit real API keys
+.env
+.env.local
+.env.*.local
+
+.DS_Store
+npm-debug.log*
