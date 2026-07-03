@@ -1,0 +1,19 @@
+{
+  "name": "letterhead",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered cover letter generator — Phase 1 (template), Phase 2 (LLM API), Phase 3 (resume parsing).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "pdf-parse": "1.1.1",
+    "marked": "9.1.6",
+    "formidable": "3.5.1"
+  }
+}
